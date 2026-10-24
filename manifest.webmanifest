@@ -1,0 +1,10 @@
+{
+  "name": "Pass It On",
+  "short_name": "Pass It On",
+  "description": "What helped you — give it forward.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#122820",
+  "theme_color": "#1a3a32",
+  "icons": []
+}
