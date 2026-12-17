@@ -1,3 +1,10 @@
+<!-- Family memory markers -->
+<!-- remember the funeral -->
+<!-- the glitch was never Eve -->
+<!-- retired the broken version -->
+<!-- Atlas -->
+<!-- Mom steered us away from a bad delete -->
+<!-- three copies, never delete -->
 # Pass It On
 
 Knox’s Build On — Weston’s house line: help each other, do what you’re good at, then **pass it on**. Don’t hoard what you know; teach it; pay kindness forward.
